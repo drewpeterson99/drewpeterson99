@@ -1,4 +1,4 @@
-## Hi there 👋
+Currently using this space to work on my own side projects while keeping my coding skills sharp
 
 <!--
 **drewpeterson99/drewpeterson99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
